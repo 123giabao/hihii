@@ -8,7 +8,7 @@ const MAX_ACTIVE_TEXTS = 20;
 if (!window["Heartlove"]) {
   window.Heartlove = {
     data: {
-      messages: ["chúc mấy bạn nữ 12a3 20/10 vv nho"],
+      messages: ["chúc Bảo Nguyên 8/3 siu vui vẻ:))", "sớm trở thành phú bà đại danh đỉnh đỉnh", "hạnh phúc bên gia đình"],
       heartColor: "rgba(23, 180, 120, 0.52)",
     },
   };
@@ -2677,4 +2677,5 @@ controls["addEventListener"]("change", () => {
     userHasMovedCamera = true;
   }
 });
+
 
